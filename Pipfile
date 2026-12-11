@@ -5,8 +5,9 @@ name = "pypi"
 
 [packages]
 python-telegram-bot = "==13.12"
+setuptools = "<81"
 
 [dev-packages]
 
 [requires]
-python_version = "3.8"
+python_version = "3.11"

@@ -1,4 +1,4 @@
-FROM python:3.8-alpine
+FROM python:3.11-alpine
 
 # install pipenv, gcc, devel
 
@@ -6,7 +6,7 @@ RUN apk add --no-cache --virtual .build-deps \
     gcc \
     musl-dev\
     python3-dev \
-    && pip install pipenv
+    && pip install --upgrade pip setuptools pipenv
 
 
 WORKDIR /code/
